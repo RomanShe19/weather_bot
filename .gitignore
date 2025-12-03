@@ -1,0 +1,7 @@
+.env
+__pycache__/
+venv/
+weather_cache.json
+user_data.json
+*.pyc
+.DS_Store
